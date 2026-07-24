@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "tip": "İlçe Sınırı", "tablo": "konya.ilce_sinirlari", "ad": "Selçuklu / Meram / Karatay Bölgesi" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [32.420, 37.830],
+            [32.540, 37.830],
+            [32.540, 37.920],
+            [32.420, 37.920],
+            [32.420, 37.830]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tip": "Mahalle Sınırı", "tablo": "konya.mahalleler", "ad": "Ferhuniye Mahallesi" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [32.480, 37.872],
+            [32.492, 37.872],
+            [32.492, 37.882],
+            [32.480, 37.882],
+            [32.480, 37.872]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tip": "Hastane 1km Tampon Bölgesi", "tablo": "analiz.v_hastane_tampon", "ad": "Numune Hastanesi 1km Buffer" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [32.470, 37.860],
+            [32.500, 37.860],
+            [32.500, 37.890],
+            [32.470, 37.890],
+            [32.470, 37.860]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tip": "Riskli Bina Analizi", "tablo": "analiz.riskli_binalar", "bina_id": 305, "risk_skoru": 89.2 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [32.483, 37.874],
+            [32.487, 37.874],
+            [32.487, 37.878],
+            [32.483, 37.878],
+            [32.483, 37.874]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tip": "Yol Ağı", "tablo": "konya.osm_yollar", "ad": "Alaaddin Bulvarı" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.480, 37.872],
+          [32.485, 37.875],
+          [32.490, 37.872]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tip": "DBSCAN Kaza Kümesi", "tablo": "analiz.v_kaza_kumeleri", "siddet": 5 },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.4846, 37.8746]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tip": "İlgi Noktası POI", "tablo": "konya.poi", "ad": "Konya Eğitim ve Araştırma Hastanesi" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.4950, 37.8650]
+      }
+    }
+  ]
+}
